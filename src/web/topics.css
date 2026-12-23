@@ -1,0 +1,36 @@
+.topicList,.suggestions,#topics{display:flex;align-items:center;flex-wrap:wrap;gap:5px 6px}
+.topicList:not(:empty){margin:0 0 6px}
+.topicList .topic{padding:2px 6px;gap:3px}
+.note .topicList{gap:4px 9px}
+.note .topicList .topic{background:none;padding:0 1px;color:var(--sage)}
+.note .topicList .topic:hover{text-decoration:underline;text-underline-offset:3px}
+.topicEditor .topicList .topic{background:#e7ecdf}
+.topic{max-width:100%;padding:3px 8px;border-radius:6px;color:#456854;background:#e9efe4;gap:4px;font:12px/1.45 var(--ui)}
+.topic::before{content:'#';opacity:.72}
+.topic span{white-space:normal;overflow-wrap:anywhere;text-align:left}
+.topic .i{width:12px;height:12px;flex:none}
+.topic:hover,.topicToggle[aria-expanded=true]{color:#31593d;background:#dce9d7}
+.topicPicker{position:fixed;z-index:30;width:min(212px,calc(100vw - 16px));padding:5px 7px;border:1px solid #d9ded0;border-radius:10px;background:#fffef9;box-shadow:0 3px 16px #313a2821,0 1px 3px #313a2810}
+.topicPicker:not([hidden]){display:flex;flex-direction:column}
+.topicPicker.upwards{flex-direction:column-reverse}
+.topicPicker.inlinePicker{padding:3px 6px;border-radius:7px;box-shadow:0 1px 6px #313a2814}
+.topicPicker.inlinePicker .row:before{display:none}
+.topicPicker .row{gap:5px}
+.topicPicker .row:before{content:'#';font-size:14px;padding-left:4px;color:var(--sage)}
+.topicPicker .row input,#dialog .topicPicker input{flex:1;min-width:0;padding:4px 0;font:13px var(--ui);border:0;outline:0;background:transparent}
+.topicPicker .row button{width:23px;height:23px;background:var(--faint);border-radius:5px;color:var(--sage)}
+.topicPicker .row button:disabled{opacity:.45}
+.topicPicker .row button svg{width:14px}
+.suggestions:not(:empty){border-top:1px solid var(--rule);padding:6px 2px 2px;max-height:min(94px,25vh);overflow:auto;overscroll-behavior:contain}
+.topicPicker.upwards .suggestions:not(:empty){border:0;border-bottom:1px solid var(--rule);padding:2px 1px 5px}
+.suggestions .topic{background:#f0f2e9}
+.suggestions .topic:hover,.suggestions .topic:focus-visible{background:#e2ebd9}
+#topics{position:relative;max-height:24vh;overflow-y:auto;gap:7px;padding:2px 1px 15px;border-bottom:1px solid var(--rule)}
+#topics .topic{padding:5px 9px}
+#topics .topic:nth-child(-n+2)::before{display:none}
+#topics .topic[aria-pressed=true]{background:var(--sage);color:white}
+#topics .topic small{font-size:11px;color:inherit;opacity:.8}
+#dialog .editTools .topicToggle{width:25px}
+#dialog .editTools .mdTools{margin-right:auto}
+@media(max-width:420px){#dialog .editTools{gap:4px}#compose .tools{gap:1px}#compose .mdTools{padding-left:3px;margin-left:1px}}
+@media(max-width:370px){#compose .primary{padding:5px 8px}#dialog .editTools .mdTools{gap:0}}

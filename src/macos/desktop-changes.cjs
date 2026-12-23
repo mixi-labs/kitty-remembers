@@ -1,0 +1,21 @@
+module.exports=({splice,swap,read})=>{
+ swap('function bigMonth(m){','function bigMonth(m,stride=29){')
+ swap('m>9?58:29','m>9?stride+29:29')
+ swap('i*29+1','i*stride+1')
+ swap('<h2>\'+title','<h2 tabindex="-1">\'+title')
+ splice('<h1>${pretty(chosen)}','<button id="sidecat"','${dayHeading()}')
+ splice('function noteRow(n){','function listView(x,filter=null)',read('record.js'))
+ splice('const dateInput=d=>','function editTask(',read('fields.js'))
+ splice('t?.done?`<label for="finished">',":''),t?'保存'", "t?.done?dateInput(t.done,'finished')")
+ splice('<button class="right" onclick="listView(', '</div>', '')
+ splice('<button onclick="menu()">${personal?', '</button>`', '<button type="button" id="saveState" hidden onclick="flush()">保存失败 · 重试')
+ // Keep both views' headings outside the scroll area.
+ swap(' cal();toolBar();if(mode===', " $('header')?.remove();cal();toolBar();if(mode===")
+ swap("$('content').scrollTop=old", "$('content').before($('header'));$('content').scrollTop=old")
+ swap("function agent(){","function agent(all=false){")
+ swap("+markdown()\n pop('准备给 Agent'", "+(all?allMarkdown():markdown())\n pop('准备给 Agent'")
+ swap("只整理所选月份的文字和附件名","只整理所选范围的文字和附件名")
+ swap("function toast(s,undo){","function toast(s,undo,duration=3700){")
+ swap("textContent='',3700)","textContent='',duration)")
+ swap("if(!$('dialog').open)$('dialog').showModal()", "if(!$('dialog').open)$('dialog').showModal();$('dialog').scrollTop=0;if(!$('dialog').querySelector('[autofocus]'))$('dialog').querySelector('h2').focus({preventScroll:true})")
+}

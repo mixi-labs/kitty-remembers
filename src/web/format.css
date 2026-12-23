@@ -1,0 +1,10 @@
+.mdTools{display:inline-flex;align-items:center;gap:1px;vertical-align:middle;color:var(--dim)}
+.mdTools button{width:24px;height:25px;border-radius:5px;font:13px/1 var(--ui)}
+.mdTools button:hover,.mdTools button:focus-visible{background:var(--rule);color:var(--sage)}
+.mdTools button:last-child{font:11px/1 var(--ui);letter-spacing:-1px}
+.mdTools i{font:italic bold 15px var(--ui)}
+#dialog .mdTools{margin-top:6px}
+.noteText u,.mdTools u{text-underline-offset:3px}
+.noteText code{font: .9em var(--ui);background:var(--faint);padding:1px 4px;border-radius:4px}
+.noteText del{color:var(--dim)}
+@media(max-width:370px){.mdTools button{width:21px}}

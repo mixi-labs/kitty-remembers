@@ -1,0 +1,54 @@
+#page{padding-top:22px}#toolbar{margin-bottom:12px}
+#grid{margin:0 0 18px;row-gap:clamp(5px,.9vh,8px)}
+.d{height:clamp(31px,5.35vh,46px)}
+#picture{min-height:75px;margin:3px auto;max-height:260px}
+.slim #picture{max-height:32vh}
+.slim #grid{margin-top:auto}
+#calfoot{padding-top:12px;margin-top:auto}
+#measure .seg{padding:0;background:none;gap:14px}
+#measure .seg button{padding:3px 0;box-shadow:none;background:none;border-radius:0;border-bottom:1px solid transparent}
+#measure .seg .on{color:var(--sage);border-color:currentColor}
+#key .sw{width:12px;height:12px}
+#totals{margin-top:14px;display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px;color:#5f695e}
+.monthLine{text-align:left;white-space:normal;line-height:1.8}
+.monthLine em{color:var(--sage);font-style:normal}
+.export{color:var(--sage);font-size:12px;gap:5px}.export .i{width:15px}
+.task .icon,.note .pair .icon{color:#93998b;width:23px;height:28px}
+.task .icon .i,.note .pair .icon .i{width:15px}
+.task .icon:hover,.note .pair .icon:hover{background:#faeee6;color:var(--rust)}
+.removeText{max-height:35vh;overflow:auto;overflow-wrap:anywhere}
+@media(hover:hover) and (pointer:fine){
+.task:not(:hover):not(:focus-within) .icon,.note:not(:hover):not(:focus-within) .pair .icon{opacity:0}
+.task:not(:hover):not(:focus-within):not(.done) .when{opacity:0}
+.task .icon,.note .pair .icon,.task .when{transition:opacity .14s,color .14s}
+}
+#pendingCaption{margin:0}.taskset .task{gap:10px;min-height:39px}.taskset .text{padding:7px 0}
+.task .when{font:12px/1.4 var(--ui);min-width:30px}
+.grip,.star{height:30px;flex:none;width:19px;color:#adb1a5}
+.grip{margin-left:-5px;color:#b6baae;cursor:grab;touch-action:none}.grip .i{width:15px}.star .i{width:16px}
+.star[aria-pressed=true]{color:#cd8e23}.star[aria-pressed=true] .i{fill:#edb647}
+#quick{min-height:39px;padding-left:24px;border-bottom:1px solid var(--rule)}#quick input{padding:7px 0}
+#doneToggle .i{width:14px;transition:transform .18s}#doneToggle[aria-expanded=true] .i{transform:rotate(90deg)}
+#compose{padding:10px 12px;margin-top:11px}#compose textarea{height:39px}
+#bottom{padding:11px 0 14px}
+.task.ghost{pointer-events:none;position:fixed;z-index:20;box-shadow:0 6px 17px #28281422;background:var(--paper);border-radius:6px;padding:0 5px}
+.task.dragging{opacity:.27}.task.before{box-shadow:inset 0 2px var(--sage)}.task.after{box-shadow:inset 0 -2px var(--sage)}
+.task.dragging .grip{cursor:grabbing}
+.mdTools{border-left:1px solid var(--rule);margin-left:4px;padding-left:6px}#dialog .mdTools{border:0;margin-left:0;padding:0}
+@media(max-height:740px){#calendar{padding-top:13px;padding-bottom:13px}#monthHead #monthNum,#monthHead #monthNum svg{height:44px}#page{padding-top:12px}#toolbar{margin-bottom:5px}#grid{row-gap:4px}.taskset .task{min-height:36px}}
+@media(max-width:400px){#totals{font-size:12px}.taskset .task{gap:7px}#quick{padding-left:21px}#compose .tools{gap:1px}}
+#header h1{font-size:25px;font-weight:600;letter-spacing:.02em}
+#header{gap:11px;margin-bottom:21px}
+#pendingCaption,#journal,#doneToggle{display:flex;align-items:center;gap:8px;color:var(--ink);line-height:1.5}
+#pendingCaption{--tint:#f8c658}
+#doneToggle{--tint:#9cbf75;margin-top:16px}
+#journal{--tint:#82b8cd;margin-top:24px}
+#doneToggle .i{color:var(--dim)}
+#doneToggle:hover{color:var(--sage)}
+#doneToggle[aria-expanded=true]{margin-bottom:4px}
+.catTitle{display:inline-flex;gap:7px;align-items:center}
+.headingMark{height:32px;width:36px;overflow:visible;flex:none;filter:url(#wax)}
+.headingName{position:relative;isolation:isolate;font-size:16px;font-weight:600;letter-spacing:.06em}
+.headingName:after{content:"";position:absolute;inset:auto -3px 1px -3px;background:var(--tint);height:7px;transform:rotate(-2deg);opacity:.52;z-index:-1;border-radius:39% 24% 51% 20%;filter:url(#wax)}
+.caption .minor,#doneToggle .minor{font-size:13px;margin-left:1px;color:#777d70}
+@media(max-height:740px){#header{margin-bottom:14px}#doneToggle,#journal{margin-top:12px}}
