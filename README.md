@@ -4,7 +4,7 @@
 
 <p align="center">一本藏在 Mac 屏幕边缘的手帐。随手写一句，勾掉一件事，月底翻翻看。</p>
 
-<p align="center"><a href="#十二个月的猫">全年插画</a> · <a href="#从源码构建">从源码构建</a> · <a href="#数据与备份">数据与备份</a> · <a href="docs/development.md">开发指南</a></p>
+<p align="center"><strong><a href="https://github.com/mixi-labs/kitty-remembers/releases/download/v1.3.2/kitty-remembers-1.3.2-universal.dmg">下载 Mac 版 1.3.2（DMG）</a></strong> · <a href="#安装">安装说明</a> · <a href="#十二个月的猫">全年插画</a> · <a href="#数据与备份">数据与备份</a> · <a href="docs/development.md">开发指南</a></p>
 
 ![十二月的双页手帐。左页是围红围巾的橘猫和完成热力图，右页是当天的待办与随笔。](docs/images/notebook.png)
 
@@ -28,9 +28,19 @@
 
 ![一月新年烟火，二月橘子熟了，三月冒出新芽，四月去追蝴蝶，五月荡秋千，六月顺流而下，七月分一口夏天，八月听一首歌，九月读到秋天，十月去看银杏，十一月一起喝一杯，十二月围巾和初雪。](docs/images/year.png)
 
+## 安装
+
+支持 macOS 13 及以上。Apple 芯片和 Intel 的 Mac 使用同一个安装包。
+
+1. [下载安装包](https://github.com/mixi-labs/kitty-remembers/releases/download/v1.3.2/kitty-remembers-1.3.2-universal.dmg)，双击打开。如果正在使用旧版，请先保存编辑内容，从菜单栏的猫头菜单退出应用。
+2. 将「小猫记得」拖入「应用程序」，然后推出磁盘映像。
+3. 从「应用程序」打开「小猫记得」。按 **⌘ ⌥ N** 写下第一条随笔。可以从菜单栏的猫头菜单开启登录时启动或退出。
+
+此版本使用临时签名，未经 Apple 公证。若首次打开时 macOS 提示无法验证开发者，请先确认下载来源，参阅 [Apple 的安全说明](https://support.apple.com/zh-cn/102445)。[发布页](https://github.com/mixi-labs/kitty-remembers/releases/tag/v1.3.2)提供 SHA-256 校验值。
+
 ## 从源码构建
 
-支持 macOS 13 及以上，兼容 Apple 芯片和 Intel。请先安装包含 Swift 编译器及 macOS SDK 的 Xcode 命令行工具，以及 Node.js。构建脚本只使用系统工具和 Node.js 内置模块。
+自行构建时，请先安装包含 Swift 编译器及 macOS SDK 的 Xcode 命令行工具，以及 Node.js。构建脚本只使用系统工具和 Node.js 内置模块。
 
 在下载并解压的项目根目录运行以下命令。
 
@@ -38,8 +48,6 @@
 bash build.sh
 open "build/小猫记得.app"
 ```
-
-首次打开后，按 ⌘ ⌥ N 写下第一条随笔。应用常驻菜单栏，可以从猫头菜单开启登录时启动或退出。当前提供的是本地构建方式，生成的应用使用临时签名，未做 Apple 公证。
 
 ## 数据与备份
 
