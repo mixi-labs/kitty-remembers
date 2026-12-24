@@ -36,7 +36,7 @@
 2. 将「小猫记得」拖入「应用程序」，然后推出磁盘映像。
 3. 从「应用程序」打开「小猫记得」。按 **⌘ ⌥ N** 写下第一条随笔。可以从菜单栏的猫头菜单开启登录时启动或退出。
 
-此版本使用临时签名，未经 Apple 公证。若首次打开时 macOS 提示无法验证开发者，请先确认下载来源，参阅 [Apple 的安全说明](https://support.apple.com/zh-cn/102445)。[发布页](https://github.com/mixi-labs/kitty-remembers/releases/tag/v1.3.2)提供 SHA-256 校验值。
+此版本使用临时签名，未经 Apple 公证。若首次打开时 macOS 提示无法验证开发者，请先确认下载来源，参阅 [Apple 的安全说明](https://support.apple.com/zh-cn/102445)。
 
 ## 从源码构建
 
